@@ -1,0 +1,19 @@
+{
+  "title": "Banco de Dados",
+  "description": "2º semestre",
+  "icon": "Database",
+  "root": true,
+  "pages": [
+    "introducao",
+    "artigo",
+    "---Modelagem de dados---",
+    "modelagem/conceitual",
+    "modelagem/fisico",
+    "---Operações e consultas---",
+    "operacoes/queries",
+    "operacoes/integridade",
+    "operacoes/procedures",
+    "---Implementação e ferramentas---",
+    "ferramentas/escolhidas"
+  ]
+}

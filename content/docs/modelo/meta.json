@@ -1,0 +1,20 @@
+{
+  "title": "Funcionalidades e Interface",
+  "description": "1º semestre",
+  "icon": "PenTool",
+  "root": true,
+  "pages": [
+    "introducao",
+    "---Regras de negócio---",
+    "regras-de-negocio/problema",
+    "regras-de-negocio/solucoes",
+    "regras-de-negocio/publico-alvo",
+    "regras-de-negocio/requisitos",
+    "---Funcionalidades---",
+    "funcionalidades/geral",
+    "funcionalidades/casos-de-uso",
+    "---Interface do sistema---",
+    "interface/sistema",
+    "interface/telas"
+  ]
+}

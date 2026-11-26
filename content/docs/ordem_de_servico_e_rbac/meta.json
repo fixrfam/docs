@@ -1,0 +1,20 @@
+{
+  "title": "Ordens de Serviço, RBAC e Infra",
+  "description": "5º semestre",
+  "icon": "Monitor",
+  "root": true,
+  "pages": [
+    "introducao",
+    "artigo",
+    "---Implementações e ferramentas---",
+    "ferramentas/escolhidas",
+    "ferramentas/interfaces",
+    "---Sistema de permissões---",
+    "sistema_permissoes/rbac",
+    "---Cadastros e gerenciamentos---",
+    "cadastros/cadastro_ordem",
+    "cadastros/gerenciamento_ordem",
+    "---Infraestrutura e CI/CD---",
+    "automacoes/infraestrutura_como_codigo_ci_cd"
+  ]
+}

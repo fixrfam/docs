@@ -1,0 +1,131 @@
+@import 'tailwindcss';
+@import 'fumadocs-ui/css/neutral.css';
+@import 'fumadocs-ui/css/preset.css';
+
+/* ------------------------------------------------------------------ */
+/* Fixr brand                                                          */
+/* ------------------------------------------------------------------ */
+
+@theme {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-jakarta), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, monospace;
+
+  /* Fixr primary scale */
+  --color-fixr-50: #eef5ff;
+  --color-fixr-100: #d9e8ff;
+  --color-fixr-200: #bcd6ff;
+  --color-fixr-300: #8ebdff;
+  --color-fixr-400: #5998ff;
+  --color-fixr-500: #1f65fe;
+  --color-fixr-600: #0b45ea;
+  --color-fixr-700: #0d37bd;
+  --color-fixr-800: #12329a;
+  --color-fixr-900: #142f79;
+  --color-fixr-950: #111d4a;
+
+  /* light */
+  --color-fd-background: #ffffff;
+  --color-fd-foreground: #09090b;
+  --color-fd-muted: #f4f4f5;
+  --color-fd-muted-foreground: #71717a;
+  --color-fd-popover: #ffffff;
+  --color-fd-popover-foreground: #09090b;
+  --color-fd-card: #fafafa;
+  --color-fd-card-foreground: #09090b;
+  --color-fd-border: #e4e4e7;
+  --color-fd-primary: #1f65fe;
+  --color-fd-primary-foreground: #ffffff;
+  --color-fd-secondary: #f4f4f5;
+  --color-fd-secondary-foreground: #18181b;
+  --color-fd-accent: #eef5ff;
+  --color-fd-accent-foreground: #0b45ea;
+  --color-fd-ring: #1f65fe;
+}
+
+.dark {
+  --color-fd-background: #09090b;
+  --color-fd-foreground: #fafafa;
+  --color-fd-muted: #18181b;
+  --color-fd-muted-foreground: #a1a1aa;
+  --color-fd-popover: #0c0c0f;
+  --color-fd-popover-foreground: #fafafa;
+  --color-fd-card: #0e0e11;
+  --color-fd-card-foreground: #fafafa;
+  --color-fd-border: rgb(255 255 255 / 0.09);
+  --color-fd-primary: #4f8bff;
+  --color-fd-primary-foreground: #ffffff;
+  --color-fd-secondary: #18181b;
+  --color-fd-secondary-foreground: #fafafa;
+  --color-fd-accent: rgb(31 101 254 / 0.14);
+  --color-fd-accent-foreground: #8ebdff;
+  --color-fd-ring: #4f8bff;
+}
+
+.dark #nd-sidebar {
+  --color-fd-muted: #141417;
+  --color-fd-secondary: #141417;
+  --color-fd-muted-foreground: #a1a1aa;
+}
+
+/* ------------------------------------------------------------------ */
+/* Base                                                                */
+/* ------------------------------------------------------------------ */
+
+html {
+  scrollbar-gutter: stable;
+}
+
+html > body[data-scroll-locked] {
+  margin-right: 0px !important;
+  --removed-body-scroll-bar-size: 0px !important;
+}
+
+::selection {
+  background: rgb(31 101 254 / 0.22);
+}
+
+/* Headings use the Fixr display face */
+h1,
+h2,
+h3,
+h4,
+.prose :where(h1, h2, h3, h4) {
+  font-family: var(--font-heading);
+  letter-spacing: -0.02em;
+}
+
+/* Subtle Fixr glow at the top of docs pages */
+#nd-page::before,
+#nd-docs-layout::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 22rem;
+  pointer-events: none;
+  z-index: -1;
+  background: radial-gradient(60% 100% at 50% 0%, rgb(31 101 254 / 0.08), transparent 70%);
+}
+
+.dark #nd-page::before,
+.dark #nd-docs-layout::before {
+  background: radial-gradient(60% 100% at 50% 0%, rgb(31 101 254 / 0.14), transparent 70%);
+}
+
+/* Grid pattern used on the landing page */
+.fixr-grid {
+  background-image:
+    linear-gradient(to right, rgb(31 101 254 / 0.07) 1px, transparent 1px),
+    linear-gradient(to bottom, rgb(31 101 254 / 0.07) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse 70% 60% at 50% 30%, #000 30%, transparent 75%);
+}
+
+/* Sidebar group labels, styled like the Fixr app ("SISTEMA", "FUNCIONALIDADES") */
+#nd-sidebar p.inline-flex.mb-1 {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-fd-muted-foreground);
+}

@@ -1,0 +1,11 @@
+{
+  "pages": [
+    "(inicio)",
+    "modelo",
+    "bancodedados",
+    "implementacoes",
+    "OAuth_e_cliente",
+    "ordem_de_servico_e_rbac",
+    "pecas_modelos_e_atribuicao"
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "title": "Requisitos",
+  "icon": "List",
+  "defaultOpen": true,
+  "pages": ["funcionais", "nao-funcionais"]
+}

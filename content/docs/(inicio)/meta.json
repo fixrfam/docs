@@ -1,0 +1,7 @@
+{
+  "title": "Visão geral",
+  "description": "Comece por aqui",
+  "icon": "House",
+  "root": true,
+  "pages": ["index", "comousar"]
+}

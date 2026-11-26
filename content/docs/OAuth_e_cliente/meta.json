@@ -1,0 +1,17 @@
+{
+  "title": "OAuth e Cliente",
+  "description": "4º semestre",
+  "icon": "Users",
+  "root": true,
+  "pages": [
+    "introducao",
+    "artigo",
+    "---Implementações e ferramentas---",
+    "ferramentas/escolhidas",
+    "ferramentas/interfaces",
+    "---Autenticação---",
+    "autenticacao/oauth",
+    "---Cadastros---",
+    "cadastros/cadastro_cliente"
+  ]
+}

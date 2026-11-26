@@ -1,0 +1,15 @@
+---
+title: "Sessão de login"
+sidebarTitle: "Sessão de login"
+icon: KeyRound
+---
+No sexto semestre foram feitas correções na forma como o Fixr renova a sessão do usuário, complementando a autenticação com JWT apresentada no [terceiro semestre](/docs/implementacoes/autenticacao/jwt).
+
+## Renovação da sessão
+O Fixr usa um token de acesso de curta duração, que é renovado automaticamente enquanto o usuário está usando o sistema. Antes da correção, quando essa renovação falhava, por exemplo porque a sessão havia sido encerrada ou o token não era mais válido, o usuário ficava preso em um loop entre a tela de login e o painel. Agora, qualquer falha na renovação da sessão encerra o login e leva o usuário de volta à tela de login.
+
+## Cache de login
+Também foi corrigido o cache usado na busca de usuários durante o login. Quando alguém tentava entrar com um email que ainda não tinha conta, o resultado "usuário não encontrado" ficava guardado no cache, e a pessoa podia continuar sem conseguir entrar mesmo depois de criar a conta. Agora esse resultado é descartado assim que a conta é criada.
+
+## Outras melhorias de segurança
+Além disso, o semestre trouxe o encerramento das outras sessões quando a senha é redefinida ou alterada e chaves de API por usuário, que herdam o cargo de quem as criou e cujo segredo é exibido uma única vez.
