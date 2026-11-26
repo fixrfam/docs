@@ -53,6 +53,10 @@
     {
       "name": "5° Cadastro ordem de serviço, RBAC e Infraestrutura",
       "url": "ordem_de_servico_e_rbac"
+    },
+    {
+      "name": "6° Peças, modelos e atribuição de OS",
+      "url": "pecas_modelos_e_atribuicao"
     }
   ],
   "anchors": [
@@ -177,6 +181,32 @@
     {
       "group": "Infraestrutura e CI/CD",
       "pages": ["ordem_de_servico_e_rbac/automacoes/infraestrutura_como_codigo_ci_cd"]
+    },
+    {
+      "group": "Início",
+      "pages": ["pecas_modelos_e_atribuicao/introducao", "pecas_modelos_e_atribuicao/artigo"]
+    },
+    {
+      "group": "Implementações e Ferramentas",
+      "pages": [
+        "pecas_modelos_e_atribuicao/ferramentas/escolhidas",
+        "pecas_modelos_e_atribuicao/ferramentas/interfaces"
+      ]
+    },
+    {
+      "group": "Cadastros",
+      "pages": [
+        "pecas_modelos_e_atribuicao/cadastros/pecas_e_servicos",
+        "pecas_modelos_e_atribuicao/cadastros/modelos"
+      ]
+    },
+    {
+      "group": "Atribuição de Ordens de Serviço",
+      "pages": ["pecas_modelos_e_atribuicao/atribuicao/setores_e_atribuicao"]
+    },
+    {
+      "group": "Autenticação",
+      "pages": ["pecas_modelos_e_atribuicao/autenticacao/sessao"]
     }
   ],
   "footerSocials": {

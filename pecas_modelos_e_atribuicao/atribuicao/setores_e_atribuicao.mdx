@@ -1,0 +1,27 @@
+---
+title: "Setores e Atribuição de Ordens de Serviço"
+sidebarTitle: "Setores e Atribuição de OS"
+icon: "people-arrows"
+iconType: "solid"
+---
+No sexto semestre foi criada a atribuição de ordens de serviço por setor. Com ela, cada ordem de serviço sabe qual equipe e qual funcionário estão responsáveis por ela em cada etapa do reparo.
+
+## Setores
+A tela de setores lista as equipes da assistência, como bancada, recepção ou estoque, com o líder e a quantidade de funcionários de cada uma. Ao abrir um setor é possível renomeá-lo, definir o líder e adicionar ou remover funcionários. Um funcionário pode fazer parte de mais de um setor.
+
+Na mesma tela é definido quem recebe a ordem de serviço em cada etapa. Para cada etapa escolhe-se um setor e, dentro dele, o responsável:
+
+-   **Pool do setor**: ninguém em específico, qualquer pessoa do setor pode pegar a ordem.
+-   **Líder do setor**: a ordem vai direto para o líder.
+-   **Funcionário específico**: a ordem vai sempre para o funcionário escolhido.
+
+Etapas sem setor definido mantêm a ordem com quem já está com ela.
+
+## Atribuição automática
+Quando uma ordem de serviço é aberta ou muda de etapa, o sistema a envia automaticamente para o setor e o responsável configurados para aquela etapa. Isso é feito por meio de eventos: o módulo de ordens de serviço avisa que a ordem foi aberta ou mudou de status, e o módulo de setores reage fazendo a atribuição dentro da mesma operação.
+
+## Reatribuição e card Responsável
+No detalhe da ordem de serviço, o card **Responsável** mostra o setor e o funcionário que estão com a ordem no momento. Pelo botão **Reatribuir** é possível passar a ordem para outro setor ou funcionário, e essa mudança fica registrada no histórico, com quem a fez.
+
+## Minhas ordens e Meus setores
+Na barra lateral foram criadas as visões **Minhas ordens**, com as ordens pelas quais o funcionário é responsável, e **Meus setores**, com o pool dos setores de que ele faz parte, mostrando as ordens esperando alguém pegar e quem está com cada uma. As duas visões podem ser exibidas em lista ou em kanban, e a escolha fica salva. No kanban, arrastar uma ordem para outra coluna muda o seu status.
