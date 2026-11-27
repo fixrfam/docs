@@ -1,7 +1,7 @@
 import { ImageZoom } from 'fumadocs-ui/components/image-zoom';
 import type { ComponentProps } from 'react';
 
-/** Framed, zoomable image with an optional caption (replaces Mintlify's `<Frame>`). */
+/** Bordered, zoomable image with an optional caption (replaces Mintlify's `<Frame>`). */
 export function Figure({
   src,
   alt,
@@ -12,8 +12,8 @@ export function Figure({
   caption?: string;
 }) {
   return (
-    <figure className="not-prose my-6 rounded-2xl border bg-fd-card p-1.5 shadow-sm">
-      <div className="overflow-hidden rounded-xl border bg-fd-background">
+    <figure className="not-prose my-6">
+      <div className="overflow-hidden rounded-lg border bg-fd-secondary/40">
         <ImageZoom
           src={src}
           alt={alt ?? caption ?? ''}
@@ -25,9 +25,7 @@ export function Figure({
         />
       </div>
       {caption && (
-        <figcaption className="px-3 pt-2.5 pb-1.5 text-center text-sm text-fd-muted-foreground">
-          {caption}
-        </figcaption>
+        <figcaption className="mt-2.5 text-center text-sm text-fd-muted-foreground">{caption}</figcaption>
       )}
     </figure>
   );

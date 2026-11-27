@@ -1,12 +1,11 @@
 import { RootProvider } from 'fumadocs-ui/provider/next';
 import type { Metadata, Viewport } from 'next';
-import { Geist_Mono, Inter, Plus_Jakarta_Sans } from 'next/font/google';
+import { Geist, Geist_Mono } from 'next/font/google';
 import { appName, siteUrl } from '@/lib/shared';
 import { ptBR } from '@/lib/translations';
 import './global.css';
 
-const inter = Inter({ subsets: ['latin'], variable: '--font-inter' });
-const jakarta = Plus_Jakarta_Sans({ subsets: ['latin'], variable: '--font-jakarta' });
+const sans = Geist({ subsets: ['latin'], variable: '--font-geist-sans' });
 const mono = Geist_Mono({ subsets: ['latin'], variable: '--font-geist-mono' });
 
 export const metadata: Metadata = {
@@ -31,7 +30,7 @@ export default function Layout({ children }: LayoutProps<'/'>) {
   return (
     <html
       lang="pt-BR"
-      className={`${inter.variable} ${jakarta.variable} ${mono.variable} font-sans antialiased`}
+      className={`${sans.variable} ${mono.variable} font-sans antialiased`}
       suppressHydrationWarning
     >
       <body className="flex min-h-screen flex-col">

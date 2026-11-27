@@ -3,15 +3,13 @@
 @import 'fumadocs-ui/css/preset.css';
 
 /* ------------------------------------------------------------------ */
-/* Fixr brand                                                          */
+/* Fixr brand — neutral shadcn-like base, Fixr blue as the only accent */
 /* ------------------------------------------------------------------ */
 
 @theme {
-  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
-  --font-heading: var(--font-jakarta), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-geist-mono), ui-monospace, SFMono-Regular, monospace;
 
-  /* Fixr primary scale */
   --color-fixr-50: #eef5ff;
   --color-fixr-100: #d9e8ff;
   --color-fixr-200: #bcd6ff;
@@ -20,52 +18,49 @@
   --color-fixr-500: #1f65fe;
   --color-fixr-600: #0b45ea;
   --color-fixr-700: #0d37bd;
-  --color-fixr-800: #12329a;
-  --color-fixr-900: #142f79;
-  --color-fixr-950: #111d4a;
 
   /* light */
   --color-fd-background: #ffffff;
-  --color-fd-foreground: #09090b;
-  --color-fd-muted: #f4f4f5;
-  --color-fd-muted-foreground: #71717a;
+  --color-fd-foreground: #0a0a0a;
+  --color-fd-muted: #f5f5f5;
+  --color-fd-muted-foreground: #737373;
   --color-fd-popover: #ffffff;
-  --color-fd-popover-foreground: #09090b;
-  --color-fd-card: #fafafa;
-  --color-fd-card-foreground: #09090b;
-  --color-fd-border: #e4e4e7;
+  --color-fd-popover-foreground: #0a0a0a;
+  --color-fd-card: #ffffff;
+  --color-fd-card-foreground: #0a0a0a;
+  --color-fd-border: #e5e5e5;
   --color-fd-primary: #1f65fe;
   --color-fd-primary-foreground: #ffffff;
-  --color-fd-secondary: #f4f4f5;
-  --color-fd-secondary-foreground: #18181b;
-  --color-fd-accent: #eef5ff;
-  --color-fd-accent-foreground: #0b45ea;
+  --color-fd-secondary: #f5f5f5;
+  --color-fd-secondary-foreground: #171717;
+  --color-fd-accent: #f5f5f5;
+  --color-fd-accent-foreground: #171717;
   --color-fd-ring: #1f65fe;
 }
 
 .dark {
-  --color-fd-background: #09090b;
+  --color-fd-background: #0a0a0a;
   --color-fd-foreground: #fafafa;
-  --color-fd-muted: #18181b;
-  --color-fd-muted-foreground: #a1a1aa;
-  --color-fd-popover: #0c0c0f;
+  --color-fd-muted: #171717;
+  --color-fd-muted-foreground: #a1a1a1;
+  --color-fd-popover: #0a0a0a;
   --color-fd-popover-foreground: #fafafa;
-  --color-fd-card: #0e0e11;
+  --color-fd-card: #0a0a0a;
   --color-fd-card-foreground: #fafafa;
-  --color-fd-border: rgb(255 255 255 / 0.09);
-  --color-fd-primary: #4f8bff;
+  --color-fd-border: #262626;
+  --color-fd-primary: #5b8fff;
   --color-fd-primary-foreground: #ffffff;
-  --color-fd-secondary: #18181b;
+  --color-fd-secondary: #171717;
   --color-fd-secondary-foreground: #fafafa;
-  --color-fd-accent: rgb(31 101 254 / 0.14);
-  --color-fd-accent-foreground: #8ebdff;
-  --color-fd-ring: #4f8bff;
+  --color-fd-accent: #1c1c1c;
+  --color-fd-accent-foreground: #fafafa;
+  --color-fd-ring: #5b8fff;
 }
 
 .dark #nd-sidebar {
-  --color-fd-muted: #141417;
-  --color-fd-secondary: #141417;
-  --color-fd-muted-foreground: #a1a1aa;
+  --color-fd-muted: #171717;
+  --color-fd-secondary: #171717;
+  --color-fd-muted-foreground: #a1a1a1;
 }
 
 /* ------------------------------------------------------------------ */
@@ -82,50 +77,28 @@ html > body[data-scroll-locked] {
 }
 
 ::selection {
-  background: rgb(31 101 254 / 0.22);
+  background: rgb(31 101 254 / 0.2);
 }
 
-/* Headings use the Fixr display face */
 h1,
 h2,
 h3,
-h4,
-.prose :where(h1, h2, h3, h4) {
-  font-family: var(--font-heading);
-  letter-spacing: -0.02em;
+.prose :where(h1, h2, h3) {
+  letter-spacing: -0.025em;
 }
 
-/* Subtle Fixr glow at the top of docs pages */
-#nd-page::before,
-#nd-docs-layout::before {
-  content: '';
-  position: absolute;
-  inset: 0 0 auto 0;
-  height: 22rem;
-  pointer-events: none;
-  z-index: -1;
-  background: radial-gradient(60% 100% at 50% 0%, rgb(31 101 254 / 0.08), transparent 70%);
-}
-
-.dark #nd-page::before,
-.dark #nd-docs-layout::before {
-  background: radial-gradient(60% 100% at 50% 0%, rgb(31 101 254 / 0.14), transparent 70%);
-}
-
-/* Grid pattern used on the landing page */
-.fixr-grid {
-  background-image:
-    linear-gradient(to right, rgb(31 101 254 / 0.07) 1px, transparent 1px),
-    linear-gradient(to bottom, rgb(31 101 254 / 0.07) 1px, transparent 1px);
-  background-size: 56px 56px;
-  mask-image: radial-gradient(ellipse 70% 60% at 50% 30%, #000 30%, transparent 75%);
-}
-
-/* Sidebar group labels, styled like the Fixr app ("SISTEMA", "FUNCIONALIDADES") */
+/* Sidebar group labels */
 #nd-sidebar p.inline-flex.mb-1 {
-  font-size: 0.7rem;
-  font-weight: 600;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  font-size: 0.75rem;
+  font-weight: 500;
   color: var(--color-fd-muted-foreground);
+}
+
+/* Diagonal hatch used to fill empty grid cells on the landing page */
+.hatch {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    var(--color-fd-border) 0 1px,
+    transparent 1px 8px
+  );
 }

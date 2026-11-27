@@ -27,25 +27,17 @@ export function ImageCard({
     <Link
       href={href}
       external={external}
-      className="not-prose group my-6 block overflow-hidden rounded-2xl border bg-fd-card text-fd-card-foreground shadow-sm transition-all hover:border-fd-primary/50 hover:shadow-lg hover:shadow-fd-primary/10"
+      className="not-prose group my-6 block overflow-hidden rounded-lg border bg-fd-card text-fd-card-foreground transition-colors hover:bg-fd-secondary/50"
     >
-      <div className="relative overflow-hidden border-b bg-fd-muted">
-        <Image
-          src={img}
-          alt={title}
-          width={1600}
-          height={900}
-          className="h-auto w-full transition-transform duration-500 group-hover:scale-[1.02]"
-        />
+      <div className="border-b bg-fd-secondary/40">
+        <Image src={img} alt={title} width={1600} height={900} className="h-auto w-full" />
       </div>
-      <div className="flex items-start gap-4 p-5">
-        <div className="flex-1">
-          <p className="font-heading text-base font-semibold">{title}</p>
-          {children && <div className="mt-1 text-sm text-fd-muted-foreground">{children}</div>}
+      <div className="flex items-start justify-between gap-4 px-4 py-3.5">
+        <div>
+          <p className="text-sm font-medium">{title}</p>
+          {children && <div className="mt-0.5 text-sm text-fd-muted-foreground">{children}</div>}
         </div>
-        <span className="mt-0.5 inline-flex size-8 shrink-0 items-center justify-center rounded-lg border bg-fd-background text-fd-muted-foreground transition-colors group-hover:border-fd-primary group-hover:bg-fd-primary group-hover:text-fd-primary-foreground">
-          <ArrowUpRight className="size-4" />
-        </span>
+        <ArrowUpRight className="mt-0.5 size-4 shrink-0 text-fd-muted-foreground transition-colors group-hover:text-fd-foreground" />
       </div>
     </Link>
   );

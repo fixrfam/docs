@@ -13,7 +13,7 @@ export function Accordion({
       title={
         icon ? (
           <span className="inline-flex items-center gap-2.5">
-            <span className="text-fd-primary [&_svg]:size-4">{resolveIcon(icon)}</span>
+            <span className="text-fd-muted-foreground [&_svg]:size-4">{resolveIcon(icon)}</span>
             {title}
           </span>
         ) : (
